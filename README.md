@@ -99,15 +99,3 @@ Nas **Opções** você configura:
 
 Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE).
 
-## Quais padrões seguir para contribuir
-
-1. Abra uma *issue* descrevendo o bug ou a ideia antes de enviar mudanças grandes.
-2. Faça um *fork*, crie uma branch a partir da principal (`feature/nome` ou `fix/nome`) e envie um *pull request* com uma descrição clara do que mudou e como testar.
-3. Siga o estilo do código existente:
-   - Nomes de classes, funções, variáveis e comentários em **português**.
-   - Uma responsabilidade por módulo (`lib/`), sem dependências externas além do Tesseract.js.
-   - Comentário explicando o **porquê** das regras não óbvias (limiares, limites de API, bloqueios).
-4. Nunca inclua chaves de API, dados pessoais ou arquivos de cache no repositório.
-5. Respeite a ordem da cascata de tradução (etapas locais primeiro, depois as APIs da melhor qualidade para a menor) e não adicione chamadas de API sem passar antes pelo cache.
-6. Teste manualmente antes de enviar: recarregue a extensão em `chrome://extensions` e verifique os modos único e automático, sem erros no console do service worker.
-7. Se mudar o comportamento, atualize este README e a documentação do projeto.
