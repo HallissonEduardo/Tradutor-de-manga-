@@ -13,10 +13,10 @@ Extensão do Chrome que traduz balões de mangá, manhua e webtoon direto na pá
 
 ## Com o que foi feito
 
-- JavaScript puro, Chrome Extension **Manifest V3** (Chrome 116+).
+- JavaScript, Chrome Extension **Manifest V3** (Chrome 116+).
 - **Tesseract.js** (WebAssembly) para o OCR, executado em um documento offscreen.
 - **IndexedDB** para o cache de traduções e `chrome.storage` para configurações, métricas e falas aprendidas.
-- APIs opcionais de tradução: **DeepL**, **Gemini** (inclusive leitura de imagem) e **MyMemory**.
+- APIs de tradução: **DeepL**, **Gemini** (inclusive leitura de imagem) e **MyMemory**.
 
 Estrutura principal:
 
@@ -64,7 +64,7 @@ Extensões de tradução de mangá costumam impor um limite muito baixo de tradu
    ```
 3. Carregue a pasta em `chrome://extensions` como descrito acima.
 
-### Chaves de API (opcionais)
+### Chaves de API
 
 A extensão funciona sem chaves, usando OCR, cache e MyMemory. Para traduções melhores, cadastre nas **Opções**:
 
